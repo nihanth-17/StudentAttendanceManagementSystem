@@ -1,0 +1,8 @@
+=== ATTENDANCE REPORT ===
+Total Students: 2
+Total Present Entries: 4
+Total Absent Entries: 0
+Total Unmarked Entries: 6
+-------------------------
+nihanth sai (91) | Present: 2 | Absent: 0 | Unmarked: 3 | Percent: 100.00%
+thor (92) | Present: 2 | Absent: 0 | Unmarked: 3 | Percent: 100.00%
